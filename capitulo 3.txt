@@ -1,0 +1,40 @@
+capitulo 3
+
+cabeamento estruturado de rede
+fornece a estrutura para uma rede funcionar com ênfase no cabeamento responsável por suportar todo o trafego de dados
+
+vantagens:
+consistencia
+suporte para equipamentos de diferentes padrões
+simplificação de movimentos, adições e alterações
+simplificação de solução de problemas
+suporte para aplicações futuras
+
+todo projeto precisa ter especificações, padrões e normas
+
+requisitos de instalação
+sistema de piso
+sistemas aéreos de canaletas/dutos
+deve seguir os requisitos das normas/ especificações
+
+cabeamento estrutura é dividido em partes
+entrada de facilidades
+sala de equipamentos
+cabeamento de backbone (vertical)- interliga os locais onde há rede
+cabeamento horizontal- espaço reservado para ligar o cabeamento vertical com o horizontal (rack de switches)
+sala(s) de comunicações
+área de trabalho
+
+cabeamento secundario- interliga os locais onde fica o rack de switches e os locais das estações de trabalho.
+
+tipos de cabos
+principais- par trançado categoria 5e,6 e 6A
+
+organizações de padronização
+ABNT
+ANSI
+EIA
+TIA
+ISO
+IEC
+IEEE

@@ -1,0 +1,56 @@
+capitulo 1
+
+rede de computadores- tem como objetivo oferecer e compartilhar diversos recursos aos usuários conectados
+
+
+Origem e bases (1940–1960)
+
+Primeiras conexões entre computadores usando infraestrutura telefônica.
+Durante a Guerra Fria, cresce a necessidade de comunicação rápida e segura.
+Pesquisas em comutação de pacotes começam (MIT, RAND, etc.).
+
+Nascimento da ARPANET (1965–1970)
+
+Estudos sobre transmissão por pacotes evoluem.
+Em 1969, surge a ARPANET (primeira rede de computadores).
+Em 1970, universidades passam a participar da rede.
+
+Expansão inicial (1970–1980)
+
+1972: cerca de 15 computadores conectados.
+1974: criação do protocolo TCP/IP (base da Internet).
+Final dos anos 70/80: surgem os primeiros provedores (ISPs) e PCs entram na rede.
+
+Padronização e crescimento (1980–1986)
+
+1981: RFCs definem o TCP/IP.
+1983: ARPANET adota TCP/IP e surge o DNS.
+1986: NSFNET amplia o acesso global às instituições acadêmicas.
+
+Popularização da Internet (1989–1995)
+
+1989: criação da World Wide Web (HTTP, HTML, URL).
+1993: sistemas com interface gráfica se popularizam.
+1994: navegador Netscape impulsiona o uso.
+1995: Internet se expande comercialmente pelo mundo.
+
+redes sem fio
+com o sucesso das redes de computadores cabeadas, surgiu a necessidade de configuração de redes mais flexíveis e de fácil mobilidade de acesso
+rede sem fio= wireless=pdrao IEEE 802.11.
+
+áreas de atuação
+cabeamento estruturado
+administração de redes
+gerenciamento de redes
+armazenamento de dados
+computação em nuvem
+segurança da informação
+
+oportunidades de negócios
+venda de produtos tecnológicos
+consultoria técnica de projetos
+desenvolvimento de sistemas que rodem em rede
+treinamentos técnicos
+instalação e certificação de cabeamento
+
+

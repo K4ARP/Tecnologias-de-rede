@@ -1,0 +1,74 @@
+capitulo 2
+tensão (V) volt
+força que empurra os elétrons pelo cabo
+representa os níveis de sinal (0 e 1 do digital)
+
+corrente elétrica (A) Ampère
+é o fluxo de elétrons no condutor
+a corrente transporta o sinal elétrico
+
+potencia elétrica (W) watt
+é a quantidade de energia consumida por segundo
+determina o consumo de energia de dispositivos
+
+resistência elétrica ( Ω ) ohm
+é a oposição à passagem da corrente
+cabo tem resistencia--> isso causa perda de sinal
+cobre- tem resistência
+fibra- não usa eletricidade, então não sofre esse problema
+
+tensão cria o sinal digital
+a corrente transporta esse sinal
+a resistencia enfraquece o sinal ao longo do caminho
+a potencia garante que os dispositivos funcionem e que o sinal seja forte o suficiente 
+
+quando se envia um dado:
+computador gera um sinal eletrico (tensão)
+esse sinal viaja como corrente pelo cabo
+a resistencia do cabo reduz um pouco o sinal
+o equeipamento do outro lado usa energia (potencia) para interpretar corretamente
+
+sinal analogico-> tensão varia continuamente -> linha ondulada
+ex: temperatura, umidadee, velocidade, pressão,luminosidade
+
+amplitude- determina a força do sinal
+frequencia- quantas vezes a onda oscila por segundo
+fase- posição da onda dentro de um ciclo em um determinado momento
+comprimento de onda- distancia fisica entre dois picos consecutivos de uma onda
+
+sinal digital- representação de informações baseadas em valores binarios discretos e descontinuos
+ex: sensores de presença, botoes e estados logicos
+binário
+alta qualidade
+processamento eficiente
+digitalização
+
+modulação de sinal
+processo de colocar uma informação num formato que ela possa ser captada por antenas
+modulação por amplitude ou frequencia-> radio AM e FM
+modulação por pulso-> usado em redes computadores
+crucial para a transmissão de dados a distancia
+sem ela a comunicação de alta velocidade a longas distancias seria inviavel
+
+digitalização
+processo de converter informações analogicas em um formato digital
+
+sincronização
+a transmissão de dados ocorre quando 2 dispositivos se comunicam
+
+corrente continua
+elétrons movem-se de forma constante em uma única direção (do polo negativo para o positivo
+possui tensão e intensidade constantes no tempo
+
+corrente alternada
+elétrons mudam de direção constantemente, oscilando para frente e para trás.
+tensão e intensidade variam ciclicamente, alternando valores positivos e negativos
+
+alternada-> tomadas de parede -> varia sentido e intensidade
+contínua-> componentes internos PC, computador, placa de rede, etc -> fluxo constante em uma direção
+
+simplex- comunicação ocorre em apenas uma direção- um dispositivo apenas transmite e o outro apenas recebe- radio FM
+half duplex- comunicação ocorre em ambas as direções, mas não simultanemanete- apenas um dispositivo transmite por vez- walkie-talkie
+full- duplex- comunicação ocorre em ambas as direções ao mesmo tempo- ambos podem transmitir e receber dados simultaneamente- telefone
+
+vazão de dados- medida que define a quantidade de dados transmitida num determinado período de tempo num meio físico de comunicação
